@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Rishav Rishu – Web Developer</title>
+  <meta name="description" content="Portfolio of Rishav Rishu, a full-stack web developer.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@500;700;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <aside class="side">
+    <h1>Rishav Rishu</h1>
+    <p class="role">Full-stack web developer</p>
+    <nav aria-label="Sections">
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <p class="links">
+      <a href="https://github.com/your-username" rel="noopener">GitHub</a>
+      <a href="https://www.linkedin.com/in/your-username" rel="noopener">LinkedIn</a>
+    </p>
+  </aside>
+
+  <main>
+    <section id="about">
+      <h2>I build web apps from database to browser.</h2>
+      <p>I'm a student developer who enjoys turning ideas into working products. I write the interface, the API behind it, and the database that holds the data. Replace this paragraph with your own story.</p>
+    </section>
+
+    <section id="projects">
+      <h2>Projects</h2>
+      <div id="project-list" aria-live="polite"><p class="note">Loading projects…</p></div>
+    </section>
+
+    <section id="skills">
+      <h2>Skills</h2>
+      <dl class="skills">
+        <dt>Frontend</dt><dd>HTML, CSS, JavaScript, React</dd>
+        <dt>Backend</dt><dd>Node.js, Express</dd>
+        <dt>Database</dt><dd>MongoDB, SQL basics</dd>
+        <dt>Tools</dt><dd>Git, GitHub, VS Code, Render</dd>
+      </dl>
+    </section>
+
+    <section id="contact">
+      <h2>Contact me</h2>
+      <form id="contact-form" novalidate>
+        <label>Name <input name="name" required maxlength="100" autocomplete="name"></label>
+        <label>Email <input name="email" type="email" required autocomplete="email"></label>
+        <label>Message <textarea name="message" rows="5" required maxlength="2000"></textarea></label>
+        <button type="submit">Send message</button>
+        <p id="form-status" role="status"></p>
+      </form>
+    </section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
